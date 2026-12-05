@@ -38,7 +38,7 @@ window.CARD = {
       "parents": "Mr. & Mrs. Waheed (Late)",
       "members": [
         { "name": "Mr. & Mrs. Asad Waheed", "phone": "" },
-        { "name": "Mr. & Mrs.Faisal Waheed", "phone": "" },
+        { "name": "Mr. & Mrs. Faisal Waheed", "phone": "" },
         { "name": "Mr. & Mrs. Jawad Nazir", "phone": "" },
       ]
     },
