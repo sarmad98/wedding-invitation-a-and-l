@@ -27,7 +27,7 @@ window.CARD = {
     "tagline": "Two hearts, one promise"
   },
   "opening": {
-    "bismillah": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
+    "bismillah": "بسم الله الرحمن الرحيم",
     "translation": "In the name of God,\nthe most Gracious,\nthe most Merciful",
     "eyebrow": "With love",
     "lede": "We cannot wait to\ncelebrate with you."
@@ -65,9 +65,9 @@ window.CARD = {
       "time": "18:00",
       "timeText": "6:00 PM onwards",
       "venue": "Eden Marquee",
-      "address": "Ring Rd, Kabooter Chowk Pakha Ghulam, Peshawar, Pakistan",
+      "address": "Ring Road, Kabooter Chowk Pakha Ghulam, Peshawar, Pakistan",
       "mapLink": "https://maps.app.goo.gl/oEHX9hs92LfsRjvV6",
-      "dressCode": "Traditional Festive",
+      "dressCode": "Traditional Dressing",
       "guests": "",
       "image": "images/baraat-photo.jpg",
       "imageFocus": "52% 33%"
@@ -77,9 +77,9 @@ window.CARD = {
       "date": "2026-12-20",
       "time": "18:00",
       "timeText": "6:00 PM onwards",
-      "venue": "Eden Marquee",
-      "address": "Ring Rd, Kabooter Chowk Pakha Ghulam, Peshawar, Pakistan",
-      "mapLink": "https://maps.app.goo.gl/oEHX9hs92LfsRjvV6",
+      "venue": "Noor Mahal Marquee",
+      "address": "Ring Road, Kabooter Chowk Pakha Ghulam, Peshawar, Pakistan",
+      "mapLink": "https://maps.app.goo.gl/TqakX4DdFsMDDJtR7",
       "dressCode": "Western Formal",
       "guests": "",
       "image": "images/walima-photo-2.jpg",
@@ -97,7 +97,7 @@ window.CARD = {
     "Allahumma Barik!",
     "Wah Wah!"
   ],
-  "dressIntro": "Traditional festive wear for Baraat and Western Formal for Walima. The details for each are below.",
+  "dressIntro": "Traditional Wear for Baraat and Western Formal for Walima. The details for each are below.",
   "faqs": [],
   "closing": {
     "line": "Thank you for watching,\nsee you there"
