@@ -11,6 +11,8 @@
   - Dates are YYYY-MM-DD, times are 24-hour HH:MM (Pakistan time, see settings).
   - To change a picture, put your photo in images/ and change its path below
     (or overwrite the existing file with the same name).
+  - imageFocus (events): the spot in the photo kept above the event box,
+    "left/right% up/down%". Easiest to set by clicking the photo in #edit.
   - To change the song, put an .mp3 in music/ and change music.file below.
 
   Personal links: add #to-Sarah-and-Family to the card's link and the message
@@ -67,7 +69,8 @@ window.CARD = {
       "mapLink": "https://maps.app.goo.gl/oEHX9hs92LfsRjvV6",
       "dressCode": "Traditional Festive",
       "guests": "",
-      "image": "images/baraat-photo.jpg"
+      "image": "images/baraat-photo.jpg",
+      "imageFocus": "52% 33%"
     },
     {
       "name": "Walima",
@@ -79,7 +82,8 @@ window.CARD = {
       "mapLink": "https://maps.app.goo.gl/oEHX9hs92LfsRjvV6",
       "dressCode": "Western Formal",
       "guests": "",
-      "image": "images/walima-photo-2.jpg"
+      "image": "images/walima-photo-2.jpg",
+      "imageFocus": "54% 41%"
     }
   ],
   "reactions": [
