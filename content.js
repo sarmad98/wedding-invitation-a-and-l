@@ -35,7 +35,7 @@ window.CARD = {
   "families": [
     {
       "side": "Groom's side",
-      "parents": "Mr. & Mrs. Waheed (Late)",
+      "parents": "Mr. & Mrs. Abdul Waheed (Late)",
       "members": [
         { "name": "Mr. & Mrs. Asad Waheed", "phone": "" },
         { "name": "Mr. & Mrs. Faisal Waheed", "phone": "" },
@@ -44,10 +44,13 @@ window.CARD = {
     },
     {
       "side": "Bride's side",
-      "parents": "Mr. & Mrs. Shehzad Nazir",
+      "parents": "Mr. & Mrs. Haji Nazir Ahmad \n Mr. & Mrs. Haji Abdullah Jan (Late)",
       "members": [
-        { "name": "Haris Shehzad", "phone": "" },
-        { "name": "Aashir Shehzad", "phone": "" }
+        { "name": "Mr. & Mrs. Shehzad Nazir", "phone": "" },        
+        { "name": "Mr. & Mrs. Jawad Nazir", "phone": "" },        
+        { "name": "Mr. & Mrs. Nawaz Nazir", "phone": "" },
+        { "name": "M. Haris Shehzad", "phone": "" },
+        { "name": "M. Aashir Shehzad", "phone": "" }
       ]
     }
   ],
